@@ -8,7 +8,7 @@ Box2D>=2.3.10
 aiohttp>=3.9
 # signing in with Google: OAuth and ID tokens (Authlib, and httpx2, the
 # HTTP client its OAuth client uses)
-authlib>=1.9
+authlib>=1.9.10
 httpx2>=2.14.0
 # the swear-word list for chat and names (moderation.py)
 better-profanity>=0.7
