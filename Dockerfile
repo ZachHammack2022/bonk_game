@@ -1,7 +1,7 @@
 # The bonk web server. Build and run:
 #   docker build -t bonk .
 #   docker run -p 8000:8000 bonk
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 COPY requirements-server.txt constraints.txt ./
